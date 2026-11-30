@@ -36,7 +36,8 @@ function loadSheet(sheetName){
 
         complete: function(results){
 
-            window.questions = results.data;
+            // window.questions = results.data;ランダムじゃない方
+            window.questions = shuffle(results.data);
             window.currentQuestion = 0;
 
             // シートモードではカテゴリ固定
