@@ -77,8 +77,22 @@ function loadSheetPromise(sheetName){
 async function loadMixedMode(){
 
     const sheetNames = [
-        "倫理・法規・概論","生理・生化","薬理","毒性","解剖・放射線","免疫・微生物・感染症","病理","実験動物・行動学",
-        "野生動物・人獣","公衆衛生・家畜衛生・食品衛生","寄生虫","内科・外科","牛・馬・豚・繁殖","家禽疾病・魚病"
+        "倫理・法規・概論",
+        "生理",
+        "生化",
+        "薬理",
+        "毒性",
+        "解剖",
+        "放射線",
+        "病理",
+        "免疫・微生物・感染症",
+        "公衆衛生・食品衛生",
+        "実験動物・行動学",
+        "内科",
+        "外科",
+        "大動物（臨床・繁殖）",
+        "野生動物・家禽疾病・魚病",
+        "寄生虫"
     ];
 
     let all = [];
@@ -403,7 +417,7 @@ function saveScore(){
             window.answerCount
         );
 
-    fetch("https://script.google.com/macros/s/AKfycbwJ3y1NKFwpsRWVGE_TJFppZMG8xa3Y4sCW3PbsgPBC6klsxMWPxZIqkC81WOuPXEsjEQ/exec",{
+    fetch("https://script.google.com/macros/s/AKfycbytuGxbCnJsXuQh5NRJrMhasJ7b4Rvi3JyXSuT1d6yFmcEECywoVQTetearxm25IBzY0Q/exec",{
 
         method:"POST",
 
@@ -441,7 +455,7 @@ function saveScore(){
 const params = new URLSearchParams(window.location.search);
 
 const mode = params.get("mode");
-const sheetName = params.get("sheet") || "生理・生化";
+const sheetName = params.get("sheet") || "生理";
 
 console.log("mode =", mode);
 console.log("sheetName =", sheetName);
@@ -487,7 +501,7 @@ if(document.getElementById("graph")){
     const username =
         localStorage.getItem("username");
 
-    fetch("https://script.google.com/macros/s/AKfycbwJ3y1NKFwpsRWVGE_TJFppZMG8xa3Y4sCW3PbsgPBC6klsxMWPxZIqkC81WOuPXEsjEQ/exec",{
+    fetch("https://script.google.com/macros/s/AKfycbytuGxbCnJsXuQh5NRJrMhasJ7b4Rvi3JyXSuT1d6yFmcEECywoVQTetearxm25IBzY0Q/exec",{
 
         method:"POST",
 
