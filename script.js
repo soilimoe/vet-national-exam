@@ -210,8 +210,11 @@ function showQuestion(){
     window.correctAnswer = q.answer;
     window.comment = q.comment;
 
+    const id = q.ID || "";
+
+    // ↓ ここを書き換え
     document.getElementById("question").innerHTML =
-        `<h4>[${category}]</h4>
+        `<h4>[${category}] ${id ? `ID: ${id}` : ""}</h4>
         ${img ? `<img src="${img}" style="max-width:100%; margin:10px 0;">` : ""}
         <h2>${q.question.replaceAll("\n","<br>")}</h2>`;
 
