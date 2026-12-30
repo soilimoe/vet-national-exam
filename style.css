@@ -99,67 +99,67 @@ button{
 
 /* 色 */
 .ethics{
-    background:#8B5FBF;
+    background:#8B5FBF; /* 倫理・法規・概論：紫 */
 }
 
 .biochemistry{
-    background:#2E8B57;
+    background:#2E8B57; /* 生化：深緑 */
 }
 
 .physiology{
-    background:#8B5FBF;
+    background:#5E8FD6; /* 生理：澄んだ空〜青系（紫被りを解消） */
 }
 
 .pharmacology{
-    background:#43A76B;
+    background:#52B788; /* 薬理：ミント寄り緑 */
 }
 
 .toxicology{
-    background:#E6B325;
+    background:#E6B325; /* 毒性：マスタード黄 */
 }
 
 .anatomy{
-    background:#D95C66;
+    background:#D95C66; /* 解剖：コーラルレッド */
 }
 
 .radio{
-    background:#8B5FBF;
+    background:#7C72C9; /* 放射線：スレート青紫 */
 }
 
 .infection{
-    background:#D97A6A;
+    background:#E07A5F; /* 免疫・微生物・感染症：テラコッタ */
 }
 
 .pathology{
-    background:#A58CC1;
+    background:#B589C6; /* 病理：明るめラベンダー */
 }
 
 .animal{
-    background:#6C6AB8;
+    background:#4D648D; /* 実験動物・行動学：ネイビー寄り青 */
 }
 
 .wild{
-    background:#A7C957;
+    background:#A7C957; /* 野生動物・家禽疾病・魚病：黄緑 */
 }
 
 .hygiene{
-    background:#4F6DB8;
+    background:#3B82A6; /* 公衆衛生・食品衛生：スチールブルー */
 }
 
 .parasite{
-    background:#2A9D8F;
+    background:#2A9D8F; /* 寄生虫：ティール */
 }
 
 .clinical{
-    background:#D97706;
+    background:#E07A1F; /* 内科：ビビッドな橙 */
 }
 
 .large{
-    background:#D79AAF;
+    background:#D79AAF; /* 大動物（臨床・繁殖）：ダスティピンク */
 }
 
 .surgery{
-    background:#E9C46A;
+    background:#E9C46A; /* 外科：サンド黄 */
 }
 
 /* =========================
